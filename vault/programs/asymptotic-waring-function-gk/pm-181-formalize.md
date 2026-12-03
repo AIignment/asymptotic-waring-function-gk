@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Exact A
 ### Unlocks
 
 - [[programs/asymptotic-waring-function-gk/pm-181-frontier|Map barriers, subcases & attack frontier for Exact Asymptotic Waring Function G(k)]]
+- [[programs/asymptotic-waring-function-gk/frt_464583713b70|Push the frontier: Exact Asymptotic Waring Function G(k)]]
 
 <!-- agihome:end -->
 

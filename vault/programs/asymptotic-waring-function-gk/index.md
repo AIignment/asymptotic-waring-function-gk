@@ -26,6 +26,7 @@ For each integer k>=3, let G(k) be the least positive integer s for which every 
 ## Steps
 
 - [[programs/asymptotic-waring-function-gk/pm-181-formalize|Formalize Exact Asymptotic Waring Function G(k) in Lean 4]] `verified` · w20
+- [[programs/asymptotic-waring-function-gk/frt_464583713b70|Push the frontier: Exact Asymptotic Waring Function G(k)]] `verified` · w60
 - [[programs/asymptotic-waring-function-gk/pm-181-frontier|Map barriers, subcases & attack frontier for Exact Asymptotic Waring Function G(k)]] `verified` · w30
 
 <!-- agihome:end -->

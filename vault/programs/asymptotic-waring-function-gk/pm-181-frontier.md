@@ -30,6 +30,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/asymptotic-waring-function-gk/pm-181-formalize|Formalize Exact Asymptotic Waring Function G(k) in Lean 4]]
 
+### Unlocks
+
+- [[programs/asymptotic-waring-function-gk/frt_464583713b70|Push the frontier: Exact Asymptotic Waring Function G(k)]]
+
 <!-- agihome:end -->
 
 ## Notes
