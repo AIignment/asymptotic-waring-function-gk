@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Exact Asymptotic Waring Fun
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 1
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/asymptotic-waring-function-gk/#step-pm-181-frontier"
